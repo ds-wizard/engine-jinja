@@ -77,7 +77,7 @@ jobs:
 
     - name: Prepare Python env
       run: |
-        python -m pip install -U pip setuptools wheel
+        python -m pip install -U pip wheel 'setuptools<81'
         mkdir dist
 
     - name: Install dependencies
