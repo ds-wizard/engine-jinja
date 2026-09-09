@@ -10,10 +10,10 @@ jobs:
     strategy:
       matrix:
         python-version: ['3.10']
-        os: ['ubuntu-22.04']
+        os: ['ubuntu-24.04']
 
     env:
-      STACK_VERSION: 3.1.1
+      STACK_VERSION: 3.11.1
       IMAGE_NAME: engine-jinja-example
       DOCKER_META_CONTEXT: './example'
       DOCKER_META_FILE: './example/Dockerfile'
@@ -48,26 +48,26 @@ jobs:
       uses: actions/cache@v6
       with:
         path: ~/.stack
-        key: stack-home-ubuntu22-${{ hashFiles('**/package.yaml')}}-${{ hashFiles('**/stack.yaml*') }}
+        key: stack-home-ubuntu24-${{ hashFiles('**/package.yaml')}}-${{ hashFiles('**/stack.yaml*') }}
         restore-keys: |
-          stack-home-ubuntu22-
+          stack-home-ubuntu24-
 
     - name: Cache haskell dir
       id: cache-haskell
       uses: actions/cache@v6
       with:
         path: haskell/.stack-work
-        key: haskell-dir-ubuntu22-${{ hashFiles('haskell/package.yaml')}}-${{ hashFiles('haskell/**/*.hs') }}
+        key: haskell-dir-ubuntu24-${{ hashFiles('haskell/package.yaml')}}-${{ hashFiles('haskell/**/*.hs') }}
         restore-keys: |
-          haskell-dir-ubuntu22-${{ hashFiles('haskell/package.yaml')}}-
-          haskell-dir-ubuntu22-
+          haskell-dir-ubuntu24-${{ hashFiles('haskell/package.yaml')}}-
+          haskell-dir-ubuntu24-
 
     - name: Cache Stack in ~/.local/bin
       id: cache-stack-local-bin
       uses: actions/cache@v6
       with:
         path: ~/.local/bin
-        key: stack-local-bin-ubuntu22-3.1.1
+        key: stack-local-bin-ubuntu24-${{ env.STACK_VERSION }}
 
     - name: Setup stack
       if: steps.cache-stack-local-bin.outputs.cache-hit != 'true'
@@ -87,7 +87,7 @@ jobs:
     - name: Install dependencies
       run: |
         pip install -r ./requirements.txt
-        pip install Nuitka==4.1.3
+        pip install Nuitka==4.2.1
 
     - name: Build libraries
       run: |

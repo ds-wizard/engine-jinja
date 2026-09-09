@@ -6,9 +6,9 @@ cabal-version: 1.12
 
 name:           engine-jinja-example
 version:        0.1.0.0
-description:    Please see the README on GitHub at <https://github.com/datastewardshipwizard/engine-jinja#readme>
-homepage:       https://github.com/datastewardshipwizard/engine-jinja#readme
-bug-reports:    https://github.com/datastewardshipwizard/engine-jinja/issues
+description:    Please see the README on GitHub at <https://github.com/ds-wizard/engine-jinja#readme>
+homepage:       https://github.com/ds-wizard/engine-jinja#readme
+bug-reports:    https://github.com/ds-wizard/engine-jinja/issues
 author:         Marek Suchánek
 maintainer:     marek.suchanek@gmail.com
 copyright:      2025 Marek Suchánek
@@ -20,7 +20,7 @@ extra-source-files:
 
 source-repository head
   type: git
-  location: https://github.com/datastewardshipwizard/engine-jinja
+  location: https://github.com/ds-wizard/engine-jinja
 
 library
   exposed-modules:

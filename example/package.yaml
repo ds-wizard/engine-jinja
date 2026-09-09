@@ -1,6 +1,6 @@
 name:                engine-jinja-example
 version:             0.1.0.0
-github:              "datastewardshipwizard/engine-jinja"
+github:              "ds-wizard/engine-jinja"
 license:             Apache-2.0
 author:              "Marek Suchánek"
 maintainer:          "marek.suchanek@gmail.com"
@@ -9,7 +9,7 @@ copyright:           "2025 Marek Suchánek"
 extra-source-files:
 - README.md
 
-description:         Please see the README on GitHub at <https://github.com/datastewardshipwizard/engine-jinja#readme>
+description:         Please see the README on GitHub at <https://github.com/ds-wizard/engine-jinja#readme>
 
 # This refers to libjinja shared library (located in ./lib directory).
 # The use of ./lib is specified in the stack.yaml file.

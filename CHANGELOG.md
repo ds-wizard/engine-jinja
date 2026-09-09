@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated MarkupSafe to 3.0.3
+- Updated Nuitka to 4.2.1
+
+### Removed
+
+- Dropped `ubuntu-22.04` and `ubuntu-22.04-arm` build targets (GitHub Actions
+  runner images deprecated as of 2026-09-17, unsupported from 2027-04-17)
+
 
 ## [1.0.0] - 2025-08-15
 
