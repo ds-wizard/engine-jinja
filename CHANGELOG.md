@@ -7,10 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [1.1.0] - 2026-09-09
+
+Maintenance release updating the bundled dependencies and the build toolchain.
+The library interface is unchanged.
+
 ### Changed
 
-- Updated MarkupSafe to 3.0.3
+- Updated bundled MarkupSafe to 3.0.3
 - Updated Nuitka to 4.2.1
+- Updated the Haskell example to Stack 3.11.1, Stackage lts-24.58, and the
+  `ubuntu:24.04` base image
 
 ### Removed
 
@@ -23,5 +31,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Initial version of the library.
 
 
-[Unreleased]: https://github.com/ds-wizard/engine-jinja/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/ds-wizard/engine-jinja/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ds-wizard/engine-jinja/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ds-wizard/engine-jinja/releases/tag/v1.0.0
