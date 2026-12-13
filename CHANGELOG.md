@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Build targets for Python 3.15
 
+### Changed
+
+- Updated Nuitka to 4.4.3 (Python 3.15 needs Nuitka 4.4 or newer)
+
 ## [1.1.0] - 2026-09-09
 
 Maintenance release updating the bundled dependencies and the build toolchain.
