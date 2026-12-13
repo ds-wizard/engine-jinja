@@ -14,6 +14,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Updated Nuitka to 4.4.3 (Python 3.15 needs Nuitka 4.4 or newer)
+- The Haskell example is built and tested with Python 3.12, the Python of its
+  Ubuntu 24.04 image
+
+### Removed
+
+- Dropped Python 3.10 (end of life) and 3.11 build targets
 
 ## [1.1.0] - 2026-09-09
 

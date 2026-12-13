@@ -7,7 +7,7 @@ An example Haskell application that demonstrates how to use the `engine-jinja` l
 ### Requirements
 
 - Stack (Haskell build tool)
-- Python (3.10 or later)
+- Python (3.12 or later)
 - Installed dependencies in `requirements.txt` (e.g., `jinja2`)
 - Compiled shared libraries as specified in [engine-jinja README](../README.md)
 
