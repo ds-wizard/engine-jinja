@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [1.2.0] - 2026-12-13
+
+Adds Python 3.15 builds and drops the Python 3.10 and 3.11 builds. The library
+interface is unchanged.
+
 ### Added
 
 - Build targets for Python 3.15
@@ -20,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Dropped Python 3.10 (end of life) and 3.11 build targets
+
 
 ## [1.1.0] - 2026-09-09
 
@@ -44,6 +51,7 @@ The library interface is unchanged.
 Initial version of the library.
 
 
-[Unreleased]: https://github.com/ds-wizard/engine-jinja/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/ds-wizard/engine-jinja/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/ds-wizard/engine-jinja/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/ds-wizard/engine-jinja/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/ds-wizard/engine-jinja/releases/tag/v1.0.0
