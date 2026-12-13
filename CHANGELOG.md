@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Build targets for Python 3.15
 
 ## [1.1.0] - 2026-09-09
 
