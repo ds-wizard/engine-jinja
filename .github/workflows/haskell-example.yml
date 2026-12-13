@@ -87,7 +87,7 @@ jobs:
     - name: Install dependencies
       run: |
         pip install -r ./requirements.txt
-        pip install Nuitka==4.2.1
+        pip install Nuitka==4.4.3
 
     - name: Build libraries
       run: |

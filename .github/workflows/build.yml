@@ -38,7 +38,7 @@ jobs:
 
     - name: Install Nuitka
       run: |
-        pip install Nuitka==4.2.1
+        pip install Nuitka==4.4.3
 
     - name: Build library with Nuitka
       run: |
